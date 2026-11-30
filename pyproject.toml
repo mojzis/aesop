@@ -14,7 +14,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "biston>=0.7.7",
-    "gerenuk>=0.5.7",
+    "gerenuk>=0.5.10",
     "introspy>=0.3.8",
     "madoqua>=0.2.12",
     "pycoati>=0.2.15",
