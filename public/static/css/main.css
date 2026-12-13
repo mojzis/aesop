@@ -135,7 +135,6 @@ footer {
 
 /* release notes: latest block (home), tool page, /news/ */
 .latest { margin: 0 0 1rem; }
-.latest .category { margin-top: 0; }
 .latest > a, .tool-news > a { color: var(--green); }
 .news-list { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .75rem; }
 .news-item {
@@ -150,6 +149,8 @@ footer {
 .news-item p a { color: var(--accent); }
 .news-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem; font-size: .85rem; color: var(--muted); }
 .news-tool { font-weight: 700; color: var(--text); }
+a.news-tool { display: inline-flex; align-items: center; gap: .4rem; align-self: center; }
+.news-icon { width: 20px; height: 20px; border-radius: 50%; object-fit: cover; }
 a.news-tool:hover { color: var(--accent); }
 .news-version { font-family: var(--mono); }
 .news-kind { text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; padding: .05rem .45rem; border-radius: 999px; border: 1px solid var(--border); }
