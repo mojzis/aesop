@@ -22,7 +22,7 @@ dev = [
     "ruff>=0.16.6",
     "ty>=0.0.78",
     "ty-find>=0.5.5",
-    "zorilla>=0.2.6",
+    "zorilla>=0.2.9",
 ]
 
 [tool.deedum]
